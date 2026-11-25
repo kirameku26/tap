@@ -6,7 +6,7 @@ class Chokudai < Formula
   license "MIT"
 
   def install
-    bin.install "chokudai"
+    bin.install "bin/chokudai"
   end
 
   test do
